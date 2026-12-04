@@ -33,8 +33,7 @@
 ### 🧑‍💻 About me
 
 -  Software Engineering & Emerging Technologies student at the **Autonomous University of Baja California (UABC)**
--  I build devices with **ESP32 / Arduino**: sensors, robotics and embedded web interfaces
--  I enjoy understanding how things work under the hood: **lexers, parsers and programming paradigms** (OOP, logic, functional)
+-  I like understanding how software works under the hood, as well as exploring the capabilities of implementing AI and improving my skills with it.
 -  **Learning:** Cybersecurity and Genetic Programming
 -  **Interests:** Cybersecurity, AI Implementation, AI Agents, Neural Networks, Software Testing
 -  **Environment:** macOS and Windows; previous experience with Kali Linux
@@ -57,8 +56,7 @@
 ### 🧑‍💻 Sobre mí
 
 -  Estudiante de Ingeniería de Software y Tecnologías Emergentes en la **Universidad Autónoma de Baja California (UABC)**
--  Construyo dispositivos con **ESP32 / Arduino**: sensores, robótica e interfaces web embebidas
--  Me gusta entender cómo funcionan las cosas por dentro: **lexers, parsers y paradigmas de programación** (POO, lógico, funcional)
+-  Me gusta comprender el software por dentro, al igual que las capacidades de poder implementar IA y mejorar mis habilidades con ella.
 -  **Aprendiendo:** Ciberseguridad y Programación Genética
 -  **Intereses:** Ciberseguridad, Implementación de IA, Agentes de IA, Redes Neuronales, Pruebas de Software
 -  **Entorno de trabajo:** macOS y Windows; experiencia previa con Kali Linux
