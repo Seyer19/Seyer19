@@ -36,6 +36,8 @@
 - 🎓 Software Engineering & Emerging Technologies student at the **Autonomous University of Baja California (UABC)**
 -  I build devices with **ESP32 / Arduino**: sensors, robotics and embedded web interfaces
 -  I enjoy understanding how things work under the hood: **lexers, parsers and programming paradigms** (OOP, logic, functional)
+-  **Learning:** Cybersecurity and Genetic Programming
+-  **Interests:** Cybersecurity, AI Implementation, AI Agents, Neural Networks, Software Testing
 -  Contact: [LinkedIn](https://www.linkedin.com/in/arath-reyes-944777406/) · [reyessarg@proton.me](mailto:reyessarg@proton.me)
 
 ###  Featured projects
@@ -57,6 +59,8 @@
 -  Estudiante de Ingeniería de Software y Tecnologías Emergentes en la **Universidad Autónoma de Baja California (UABC)**
 -  Construyo dispositivos con **ESP32 / Arduino**: sensores, robótica e interfaces web embebidas
 -  Me gusta entender cómo funcionan las cosas por dentro: **lexers, parsers y paradigmas de programación** (POO, lógico, funcional)
+-  **Aprendiendo:** Ciberseguridad y Programación Genética
+-  **Intereses:** Ciberseguridad, Implementación de IA, Agentes de IA, Redes Neuronales, Pruebas de Software
 -  Contacto: [LinkedIn](https://www.linkedin.com/in/arath-reyes-944777406/) · [reyessarg@proton.me](mailto:reyessarg@proton.me)
 
 ###  Proyectos destacados
