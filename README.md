@@ -18,13 +18,12 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Haskell-5D4F85?style=flat-square&logo=haskell&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prolog-E61B23?style=flat-square" />
   <br/>
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
   <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white" />
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" />
 </p>
 
 ---
@@ -33,11 +32,12 @@
 
 ### 🧑‍💻 About me
 
-- 🎓 Software Engineering & Emerging Technologies student at the **Autonomous University of Baja California (UABC)**
+-  Software Engineering & Emerging Technologies student at the **Autonomous University of Baja California (UABC)**
 -  I build devices with **ESP32 / Arduino**: sensors, robotics and embedded web interfaces
 -  I enjoy understanding how things work under the hood: **lexers, parsers and programming paradigms** (OOP, logic, functional)
 -  **Learning:** Cybersecurity and Genetic Programming
 -  **Interests:** Cybersecurity, AI Implementation, AI Agents, Neural Networks, Software Testing
+-  **Environment:** macOS and Windows; previous experience with Kali Linux
 -  Contact: [LinkedIn](https://www.linkedin.com/in/arath-reyes-944777406/) · [reyessarg@proton.me](mailto:reyessarg@proton.me)
 
 ###  Featured projects
@@ -61,6 +61,7 @@
 -  Me gusta entender cómo funcionan las cosas por dentro: **lexers, parsers y paradigmas de programación** (POO, lógico, funcional)
 -  **Aprendiendo:** Ciberseguridad y Programación Genética
 -  **Intereses:** Ciberseguridad, Implementación de IA, Agentes de IA, Redes Neuronales, Pruebas de Software
+-  **Entorno de trabajo:** macOS y Windows; experiencia previa con Kali Linux
 -  Contacto: [LinkedIn](https://www.linkedin.com/in/arath-reyes-944777406/) · [reyessarg@proton.me](mailto:reyessarg@proton.me)
 
 ###  Proyectos destacados
