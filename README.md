@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Arath Reyes </h1>
+<h1 align="center">Hi, I'm Arath Reyes 👋</h1>
 <h3 align="center">Software Engineering &amp; Emerging Technologies Student · UABC · Mexico</h3>
 
 <p align="center">
